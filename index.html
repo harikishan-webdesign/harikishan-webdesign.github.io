@@ -1,108 +1,154 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>हरि किशन | फ्रीलांसर वेबसाइट डिज़ाइनर</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #0f172a;
-      color: white;
-      text-align: center;
-    }
-    .top {
-      padding: 80px 20px 40px 20px;
-    }
-    h1 {
-      font-size: 3.5rem;
-      margin: 0;
-    }
-    .top p {
-      font-size: 1.5rem;
-      color: #38bdf8;
-      margin-top: 10px;
-    }
-    h2 {
-      font-size: 2rem;
-      margin-bottom: 20px;
-      margin-top: 50px;
-    }
-    .services, .samples {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 20px;
-      padding: 20px;
-    }
-    .card {
-      background: #1e293b;
-      border: 1px solid #38bdf8;
-      border-radius: 12px;
-      padding: 30px;
-      width: 220px;
-      font-size: 1.2rem;
-    }
-    .sample {
-      border-radius: 12px;
-      width: 260px;
-      padding: 40px 20px;
-      font-size: 1.3rem;
-      font-weight: bold;
-    }
-    .sample span {
-      display: block;
-      font-size: 0.9rem;
-      font-weight: normal;
-      margin-top: 10px;
-    }
-    .s1 { background: #b91c1c; }
-    .s2 { background: #7c3aed; }
-    .s3 { background: #b45309; }
-    .note {
-      color: #94a3b8;
-      font-size: 0.95rem;
-    }
-    .contact {
-      padding: 20px 20px 80px 20px;
-    }
-    .btn {
-      display: inline-block;
-      background: #38bdf8;
-      color: #0f172a;
-      text-decoration: none;
-      font-size: 1.2rem;
-      font-weight: bold;
-      padding: 15px 30px;
-      border-radius: 10px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HARI KISHAN | HK DESIGN</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background-color:#050816;background-image:radial-gradient(rgba(56,189,248,.12) 1px,transparent 1px);background-size:28px 28px;color:white;line-height:1.7}
+a{text-decoration:none;color:inherit}
+nav{position:sticky;top:0;background:#080e20;padding:16px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;border-bottom:1px solid #263d60;z-index:20}
+.logo{font-size:22px;font-weight:bold;color:#38bdf8}
+nav ul{display:flex;gap:14px;list-style:none;flex-wrap:wrap}
+nav a{font-size:13px;color:white}
+.hero{position:relative;overflow:hidden;text-align:center;padding:90px 20px;background:linear-gradient(rgba(5,8,22,.82),rgba(5,8,22,.94)),url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1400") center/cover no-repeat}
+.hero>*{position:relative;z-index:2}
+.deco{position:absolute;z-index:1;color:#38bdf8;opacity:.22;font-weight:bold;pointer-events:none;animation:float 6s ease-in-out infinite}
+.d1{top:8%;left:6%;font-size:44px}
+.d2{top:18%;right:8%;font-size:50px;animation-delay:1s}
+.d3{top:52%;left:4%;font-size:42px;animation-delay:2s}
+.d4{top:60%;right:6%;font-size:46px;animation-delay:3s}
+.d5{bottom:8%;left:20%;font-size:38px;animation-delay:1.5s}
+.d6{bottom:10%;right:22%;font-size:40px;animation-delay:2.5s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.profile{width:150px;height:150px;object-fit:cover;border-radius:50%;border:4px solid #38bdf8;box-shadow:0 0 25px #38bdf8;margin-bottom:20px}
+h1{font-size:clamp(38px,8vw,70px)}
+.blue{color:#38bdf8}
+.hero h2{color:#c4b5fd;margin-top:10px}
+.hero p{max-width:650px;margin:20px auto;color:#cbd5e1}
+.btn{display:inline-block;padding:12px 24px;margin:8px;background:#0284c7;border-radius:30px;font-weight:bold}
+.wa{background:#16a34a}
+.wa-float{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#16a34a;color:white;font-size:11px;font-weight:bold;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.2;box-shadow:0 4px 15px rgba(0,0,0,.5);z-index:30}
+section{padding:65px 7%}
+.heading{text-align:center;color:#38bdf8;font-size:30px;margin-bottom:30px}
+.about{text-align:center;max-width:800px;margin:auto;color:#cbd5e1}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:rgba(16,27,49,.92);border:1px solid #263e60;border-radius:15px;padding:22px;transition:.2s}
+.card:hover{transform:translateY(-5px);border-color:#38bdf8}
+.card h3{color:#38bdf8;margin-bottom:10px}
+.card p{color:#cbd5e1;font-size:14px}
+.project img{width:100%;height:160px;object-fit:cover;border-radius:10px;margin-bottom:12px}
+.tag{color:#38bdf8;font-size:12px;display:inline-block;margin-top:10px}
+.contact{text-align:center;background:#0b1730}
+.contact p{color:#cbd5e1;margin:12px}
+.email{display:inline-block;margin:15px;padding:12px;border:1px solid #38bdf8;border-radius:10px;color:#38bdf8;overflow-wrap:anywhere}
+footer{text-align:center;padding:25px;color:#94a3b8;border-top:1px solid #263e60}
+@media(max-width:600px){nav{flex-direction:column}nav ul{justify-content:center;gap:10px}section{padding:50px 5%}.deco{font-size:30px!important}}
+</style>
 </head>
 <body>
-  <div class="top">
-    <h1>हरि किशन</h1>
-    <p>फ्रीलांसर | वेबसाइट डिज़ाइनर</p>
-  </div>
 
-  <h2>मेरी सर्विसेज़</h2>
-  <div class="services">
-    <div class="card">बिज़नेस वेबसाइट</div>
-    <div class="card">पर्सनल पोर्टफोलियो</div>
-    <div class="card">लैंडिंग पेज</div>
-  </div>
+<nav>
+<div class="logo">HK. DESIGN</div>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#portfolio">Portfolio</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
 
-  <h2>मेरे काम के नमूने</h2>
-  <p class="note">ये नमूना डिज़ाइन हैं, यानी दिखाने के लिए बनाए गए हैं।</p>
-  <div class="samples">
-    <div class="sample s1">बॉक्सिंग जिम वेबसाइट<span>नमूना डिज़ाइन</span></div>
-    <div class="sample s2">फ़ोटोग्राफ़र पोर्टफोलियो<span>नमूना डिज़ाइन</span></div>
-    <div class="sample s3">कैफ़े लैंडिंग पेज<span>नमूना डिज़ाइन</span></div>
-  </div>
+<header class="hero" id="home">
+<span class="deco d1">&lt;/&gt;</span>
+<span class="deco d2">💻</span>
+<span class="deco d3">{ }</span>
+<span class="deco d4">🎨</span>
+<span class="deco d5">#</span>
+<span class="deco d6">&lt;html&gt;</span>
+<img class="profile" src="https://i.ibb.co/yFXnSjp7/27c1f39da516c319e0315f22578400ada9e3f07692d5334809719a7a3b937b90.gif" alt="Hari Kishan">
+<h1>HARI <span class="blue">KISHAN</span></h1>
+<h2>Freelancer &amp; Website Designer</h2>
+<p>मैं आधुनिक, आकर्षक और मोबाइल-फ्रेंडली वेबसाइट डिजाइन करना सीख रहा हूँ। मेरा लक्ष्य आपके आइडिया को एक शानदार ऑनलाइन पहचान देना है।</p>
+<a class="btn" href="#portfolio">My Portfolio</a>
+<a class="btn" href="#contact">Contact Me</a>
+<a class="btn wa" href="https://wa.me/918107301610?text=नमस्ते%20हरि%20जी%2C%20मुझे%20वेबसाइट%20बनवानी%20है।">WhatsApp</a>
+</header>
 
-  <div class="contact">
-    <h2>संपर्क करें</h2>
-    <a class="btn" href="mailto:hkjaato72@gmail.com">hkjaato72@gmail.com</a>
-  </div>
+<section id="about">
+<h2 class="heading">About Me | मेरे बारे में</h2>
+<div class="about">
+<p>नमस्ते! मेरा नाम Hari Kishan है। मुझे वेबसाइट डिजाइन और नई डिजिटल स्किल्स सीखना पसंद है। मैं सुंदर, आसान और मोबाइल-फ्रेंडली वेबसाइट बनाने का अभ्यास कर रहा हूँ।</p>
+</div>
+</section>
+
+<section id="services">
+<h2 class="heading">My Services | मेरी सेवाएँ</h2>
+<div class="cards">
+<div class="card"><h3>Business Website</h3><p>छोटे बिजनेस और दुकानों के लिए वेबसाइट।</p></div>
+<div class="card"><h3>Portfolio Website</h3><p>आपकी पहचान और काम दिखाने के लिए पोर्टफोलियो।</p></div>
+<div class="card"><h3>Landing Page</h3><p>प्रोडक्ट या सर्विस के लिए आकर्षक पेज।</p></div>
+<div class="card"><h3>Blog Website</h3><p>लेख और जानकारी साझा करने के लिए ब्लॉग।</p></div>
+<div class="card"><h3>Education Website</h3><p>क्लास और कोर्स की जानकारी के लिए वेबसाइट।</p></div>
+<div class="card"><h3>Mobile-Friendly Design</h3><p>फोन, टैबलेट और कंप्यूटर के लिए डिजाइन।</p></div>
+</div>
+</section>
+
+<section id="portfolio">
+<h2 class="heading">Portfolio | मेरे डिजाइन</h2>
+<p style="text-align:center;color:#b8c5d9;margin-bottom:25px">ये अभ्यास के लिए डेमो डिजाइन हैं।</p>
+<div class="cards">
+<div class="card project">
+<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800" alt="Business website">
+<h3>Business Website Demo</h3><p>आधुनिक बिजनेस वेबसाइट का नमूना।</p><span class="tag">Demo Design</span>
+</div>
+<div class="card project">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800" alt="Portfolio website">
+<h3>Portfolio Website Demo</h3><p>पर्सनल पोर्टफोलियो का नमूना।</p><span class="tag">Demo Design</span>
+</div>
+<div class="card project">
+<img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=800" alt="Creative design">
+<h3>Creative Landing Page</h3><p>लैंडिंग पेज का नमूना डिजाइन।</p><span class="tag">Demo Design</span>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="heading">My Skills | मेरी स्किल्स</h2>
+<div class="cards">
+<div class="card"><h3>HTML</h3><p>Learning &amp; Practising</p></div>
+<div class="card"><h3>CSS</h3><p>Learning &amp; Practising</p></div>
+<div class="card"><h3>Responsive Design</h3><p>Learning &amp; Practising</p></div>
+<div class="card"><h3>Website Layout</h3><p>Learning &amp; Practising</p></div>
+</div>
+</section>
+
+<section>
+<h2 class="heading">My Work Process | काम करने का तरीका</h2>
+<div class="cards">
+<div class="card"><h3>01. Discussion</h3><p>आपकी जरूरत समझना।</p></div>
+<div class="card"><h3>02. Planning</h3><p>वेबसाइट का ढाँचा तय करना।</p></div>
+<div class="card"><h3>03. Design</h3><p>रंग और लेआउट तैयार करना।</p></div>
+<div class="card"><h3>04. Review</h3><p>वेबसाइट की जाँच और सुधार करना।</p></div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2 class="heading">Contact Me | संपर्क करें</h2>
+<p>वेबसाइट डिजाइन के बारे में बात करने के लिए WhatsApp या ईमेल करें।</p>
+<a class="btn wa" href="https://wa.me/918107301610?text=नमस्ते%20हरि%20जी%2C%20मुझे%20वेबसाइट%20बनवानी%20है।">WhatsApp पर बात करें</a><br>
+<a class="email" href="mailto:hkjaato72@gmail.com">hkjaato72@gmail.com</a><br>
+<a class="btn" href="mailto:hkjaato72@gmail.com">Send Email</a>
+</section>
+
+<footer>
+<p>© 2026 HARI KISHAN | HK. DESIGN</p>
+<p>Designed with creativity and continuous learning.</p>
+</footer>
+
+<a class="wa-float" href="https://wa.me/918107301610?text=नमस्ते%20हरि%20जी%2C%20मुझे%20वेबसाइट%20बनवानी%20है।">WhatsApp</a>
+
 </body>
-  </html>
+      </html>
